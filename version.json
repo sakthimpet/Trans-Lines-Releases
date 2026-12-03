@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 43,
-  "versionName": "1.0.42",
-  "releaseDate": "2026-11-29",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.42/app-release.apk",
-  "apkChecksum": "5a5ffd65fdfac800f03f70f81dfd6b354fbaf58fac28e354b867e84a25306032",
-  "apkSize": "74.4 MB",
+  "versionCode": 44,
+  "versionName": "1.0.43",
+  "releaseDate": "2026-12-04",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.43/app-release.apk",
+  "apkChecksum": "8d278f1381780bf5688600da45960299812962c107f18570e62f4df644170070",
+  "apkSize": "26.0 MB",
   "releaseStatus": "Active",
-  "releaseNotes": "1. Standards-Compliant Crossings Excel (.xlsx) Export: Completely resolved the 'Excel found unreadable content' corruption warning. Replaced byte truncation with safe UTF-8 encoding (preserving en-dashes, special symbols, and Unicode strings without producing illegal XML 1.0 control codes), corrected OpenXML styles.xml schema structure, added explicit column widths and sheet margins, and formatted numeric clearance values.\n2. Smart Crossing Detection Reconciliation: Non-destructive idempotent GIS detection engine with deterministic identity keys, persistent rejection suppression ledger surviving restarts and re-detections, and comprehensive detection summary dialog displaying new, updated, preserved, and suppressed records.\n3. Excel Import & Abstract Compatibility: Verified 100% two-way compatibility with CrossingsImportService and direct repair-free opening in Microsoft Excel.",
+  "releaseNotes": "1. OTA Package Size Optimization (< 26 MB): Switched release APK packaging to arm64-v8a-only (removing redundant x86/x86_64 emulator & unused armeabi-v7a binaries) and optimized app logo/icon assets, reducing OTA download size from 74.4 MB to 26.0 MB (~65% smaller) without removing any GIS, map, or feeder features.\n2. Crossings Map Badges & Collision Avoidance: Added compact dark floating crossing pills (e.g. River 10-11, NH 12-13) anchored to true intersection coordinates with screen-space de-confliction, verified-first display, and direct popup inspection without auto pan/zoom.\n3. Map Legend & Layer Manager Integration: Added Crossing Categories color key to Map Legend and Crossing Badges / Verified-Only / Category filter controls to GIS Layer Manager.\n4. Clean Crossings Reports & Exports: Removed legacy Major Roads and Canal categories from PDF, JPEG, and Excel abstract exports while fixing double-line spacing initial render and Crossings UI responsiveness.",
   "stableVersionIdentifier": "1.0.10",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 42,
-    "versionName": "1.0.41",
-    "releaseDate": "2026-11-28",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.41/app-release.apk",
-    "apkChecksum": "c85aef1d2085afd5e733e89c820d9dcbcd2b16f2e8237792fd7b2722a2ccc7e1",
+    "versionCode": 43,
+    "versionName": "1.0.42",
+    "releaseDate": "2026-11-29",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.42/app-release.apk",
+    "apkChecksum": "5a5ffd65fdfac800f03f70f81dfd6b354fbaf58fac28e354b867e84a25306032",
     "apkSize": "74.4 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "1. Universal LILO (Line-In / Line-Out) Feeder Route Engine: Complete architectural implementation of intermediate substation loop routes (A-End -> Main Before Station -> Station Entry -> Loop IN -> Loop Peak -> Loop OUT -> Station Exit -> Main Continuation -> B-End). Eliminates 1-tower collapse bug, prevents zero-length duplicate transitions, and seamlessly supports same or independent entry/exit towers.\n2. LILO Visual Badges & UI: Route sequence verification displays distinct visual indicators for Main Route, Loop IN, Loop OUT, and Main Route Continuation with live cumulative chainage.\n3. Universal Fault Inspection Integration: Real-time mapping of fault distances across intermediate station loops in forward and reverse reference directions with accurate bracketing tower detection.\n4. Standardized Crossing Verification & Editor: Unified single full-screen editor across Map popups and Crossings Abstract with CEA compliance verification."
+    "releaseNotes": "1. Standards-Compliant Crossings Excel (.xlsx) Export: Completely resolved the 'Excel found unreadable content' corruption warning. Replaced byte truncation with safe UTF-8 encoding (preserving en-dashes, special symbols, and Unicode strings without producing illegal XML 1.0 control codes), corrected OpenXML styles.xml schema structure, added explicit column widths and sheet margins, and formatted numeric clearance values.\n2. Smart Crossing Detection Reconciliation: Non-destructive idempotent GIS detection engine with deterministic identity keys, persistent rejection suppression ledger surviving restarts and re-detections, and comprehensive detection summary dialog displaying new, updated, preserved, and suppressed records.\n3. Excel Import & Abstract Compatibility: Verified 100% two-way compatibility with CrossingsImportService and direct repair-free opening in Microsoft Excel."
   }
 }
