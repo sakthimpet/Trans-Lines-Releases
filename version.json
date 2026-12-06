@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 46,
-  "versionName": "1.0.45",
+  "versionCode": 47,
+  "versionName": "1.0.46",
   "releaseDate": "2026-12-06",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.45/app-release.apk",
-  "apkChecksum": "549eb3be62d2a0cac569ef3167cc51f8126ed63c3440551409dddd29f9ebff2b",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.46/app-release.apk",
+  "apkChecksum": "9751f538d1ef09ca9ea0e31c7b0d4f9783dd0ff961547eadd1198d42b19177b3",
   "apkSize": "26.1 MB",
   "releaseStatus": "Active",
-  "releaseNotes": "1. Tension Tower Identification & Differentiated Map Markers: Added per-feeder 'Tension Towers' option to each 110kV/230kV feeder's three-dot menu in the Right Feeder Drawer. Supports searching alphanumeric Location Numbers (31A, 4T, 10/1T, 10/2), multi-selection, Select All/Clear All, and SQLite persistence scoped strictly by (tower_id, feeder_id) without altering coordinates, sequence, or other feeders.\n2. Differentiated Map Display & Settings: Manually designated Tension Towers render in a configurable high-contrast color (Settings -> Tension Tower Marker Color) while Suspension Towers retain the feeder's color, and both honor the selected Marker Shape (Circle, Square, Ring, Triangle, Pin). Saving refreshes only the edited feeder's markers.\n3. Map Legend Distinction: Updated Map Legend with a Tower Types section displaying matching shapes and colors for Suspension Tower vs Tension Tower.",
+  "releaseNotes": "1. Tension Tower Black-X Marker Design: Designated Tension Towers now render at 1.4x size with an orange fill, dark outer ring, white separation border, and bold centered black 'X' inside the selected Settings Marker Shape (Circle, Square, Ring, Triangle, Pin).\n2. Suspension Tower Distinction & Map Legend: Suspension Towers retain normal size, feeder-specific color, and no 'X' symbol; Map Legend updated to display the orange black-X marker for Tension Towers alongside Suspension Towers.",
   "stableVersionIdentifier": "1.0.10",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 45,
-    "versionName": "1.0.44",
-    "releaseDate": "2026-12-04",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.44/app-release.apk",
-    "apkChecksum": "36c6565ed54888667826fc3ab05fd1c7eca19436fd4723d23987aae70b9ebe7b",
-    "apkSize": "26.0 MB",
+    "versionCode": 46,
+    "versionName": "1.0.45",
+    "releaseDate": "2026-12-06",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.45/app-release.apk",
+    "apkChecksum": "549eb3be62d2a0cac569ef3167cc51f8126ed63c3440551409dddd29f9ebff2b",
+    "apkSize": "26.1 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "1. Fixed Crossings Layer Badges Visibility on Map: Restored displaying all eligible crossings (auto-detected, pending verification, and verified) when enabling the Crossings layer so all valid NH, SH, Main River, Railway, and EHT badges appear immediately without requiring prior verification; Verified-Only remains available as an optional toggle in Layer Manager.\n2. Seed & Startup Preference Race Fixes: Fixed snake_case/camelCase field parsing when seeding crossings_seed_data.json, synchronized layer preference loading with map rebuilds, and added coordinate/category validation plus CrossingBadge hit-test canvas expansion and pipeline diagnostics.\n3. Lightweight OTA Package (< 26 MB): Retained arm64-v8a release optimization and downscaled app assets for fast 26.0 MB OTA downloads."
+    "releaseNotes": "1. Tension Tower Identification & Differentiated Map Markers: Added per-feeder 'Tension Towers' option to each 110kV/230kV feeder's three-dot menu in the Right Feeder Drawer. Supports searching alphanumeric Location Numbers (31A, 4T, 10/1T, 10/2), multi-selection, Select All/Clear All, and SQLite persistence scoped strictly by (tower_id, feeder_id) without altering coordinates, sequence, or other feeders.\n2. Differentiated Map Display & Settings: Manually designated Tension Towers render in a configurable high-contrast color (Settings -> Tension Tower Marker Color) while Suspension Towers retain the feeder's color, and both honor the selected Marker Shape (Circle, Square, Ring, Triangle, Pin). Saving refreshes only the edited feeder's markers.\n3. Map Legend Distinction: Updated Map Legend with a Tower Types section displaying matching shapes and colors for Suspension Tower vs Tension Tower."
   }
 }
