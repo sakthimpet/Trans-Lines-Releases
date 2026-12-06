@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 45,
-  "versionName": "1.0.44",
-  "releaseDate": "2026-12-04",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.44/app-release.apk",
-  "apkChecksum": "36c6565ed54888667826fc3ab05fd1c7eca19436fd4723d23987aae70b9ebe7b",
-  "apkSize": "26.0 MB",
+  "versionCode": 46,
+  "versionName": "1.0.45",
+  "releaseDate": "2026-12-06",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.45/app-release.apk",
+  "apkChecksum": "549eb3be62d2a0cac569ef3167cc51f8126ed63c3440551409dddd29f9ebff2b",
+  "apkSize": "26.1 MB",
   "releaseStatus": "Active",
-  "releaseNotes": "1. Fixed Crossings Layer Badges Visibility on Map: Restored displaying all eligible crossings (auto-detected, pending verification, and verified) when enabling the Crossings layer so all valid NH, SH, Main River, Railway, and EHT badges appear immediately without requiring prior verification; Verified-Only remains available as an optional toggle in Layer Manager.\n2. Seed & Startup Preference Race Fixes: Fixed snake_case/camelCase field parsing when seeding crossings_seed_data.json, synchronized layer preference loading with map rebuilds, and added coordinate/category validation plus CrossingBadge hit-test canvas expansion and pipeline diagnostics.\n3. Lightweight OTA Package (< 26 MB): Retained arm64-v8a release optimization and downscaled app assets for fast 26.0 MB OTA downloads.",
+  "releaseNotes": "1. Tension Tower Identification & Differentiated Map Markers: Added per-feeder 'Tension Towers' option to each 110kV/230kV feeder's three-dot menu in the Right Feeder Drawer. Supports searching alphanumeric Location Numbers (31A, 4T, 10/1T, 10/2), multi-selection, Select All/Clear All, and SQLite persistence scoped strictly by (tower_id, feeder_id) without altering coordinates, sequence, or other feeders.\n2. Differentiated Map Display & Settings: Manually designated Tension Towers render in a configurable high-contrast color (Settings -> Tension Tower Marker Color) while Suspension Towers retain the feeder's color, and both honor the selected Marker Shape (Circle, Square, Ring, Triangle, Pin). Saving refreshes only the edited feeder's markers.\n3. Map Legend Distinction: Updated Map Legend with a Tower Types section displaying matching shapes and colors for Suspension Tower vs Tension Tower.",
   "stableVersionIdentifier": "1.0.10",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 44,
-    "versionName": "1.0.43",
+    "versionCode": 45,
+    "versionName": "1.0.44",
     "releaseDate": "2026-12-04",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.43/app-release.apk",
-    "apkChecksum": "8d278f1381780bf5688600da45960299812962c107f18570e62f4df644170070",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.44/app-release.apk",
+    "apkChecksum": "36c6565ed54888667826fc3ab05fd1c7eca19436fd4723d23987aae70b9ebe7b",
     "apkSize": "26.0 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "1. OTA Package Size Optimization (< 26 MB): Switched release APK packaging to arm64-v8a-only (removing redundant x86/x86_64 emulator & unused armeabi-v7a binaries) and optimized app logo/icon assets, reducing OTA download size from 74.4 MB to 26.0 MB (~65% smaller) without removing any GIS, map, or feeder features.\n2. Crossings Map Badges & Collision Avoidance: Added compact dark floating crossing pills (e.g. River 10-11, NH 12-13) anchored to true intersection coordinates with screen-space de-confliction, verified-first display, and direct popup inspection without auto pan/zoom.\n3. Map Legend & Layer Manager Integration: Added Crossing Categories color key to Map Legend and Crossing Badges / Verified-Only / Category filter controls to GIS Layer Manager.\n4. Clean Crossings Reports & Exports: Removed legacy Major Roads and Canal categories from PDF, JPEG, and Excel abstract exports while fixing double-line spacing initial render and Crossings UI responsiveness."
+    "releaseNotes": "1. Fixed Crossings Layer Badges Visibility on Map: Restored displaying all eligible crossings (auto-detected, pending verification, and verified) when enabling the Crossings layer so all valid NH, SH, Main River, Railway, and EHT badges appear immediately without requiring prior verification; Verified-Only remains available as an optional toggle in Layer Manager.\n2. Seed & Startup Preference Race Fixes: Fixed snake_case/camelCase field parsing when seeding crossings_seed_data.json, synchronized layer preference loading with map rebuilds, and added coordinate/category validation plus CrossingBadge hit-test canvas expansion and pipeline diagnostics.\n3. Lightweight OTA Package (< 26 MB): Retained arm64-v8a release optimization and downscaled app assets for fast 26.0 MB OTA downloads."
   }
 }
