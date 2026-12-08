@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 48,
-  "versionName": "1.0.47",
-  "releaseDate": "2026-12-07",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.47/app-release.apk",
-  "apkChecksum": "32b7a16f85e537f256cce46d299a1105e923e7914ba24c0af2d447385d024c8c",
-  "apkSize": "26.2 MB",
+  "versionCode": 49,
+  "versionName": "1.0.48",
+  "releaseDate": "2026-12-08",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.48/app-release.apk",
+  "apkChecksum": "ad74dd79751890d2fa4a712cda325f7b22a3a2204b8ca443efb4539ca33685f4",
+  "apkSize": "26.4 MB",
   "releaseStatus": "Active",
-  "releaseNotes": "1. Feeder & Tower Abstract Module: Added 5-tab Feeder & Tower Abstract (Feeder Abstract, Tower Abstract, DC / SC Verification, Feeder-wise Breakdown, Data Reconciliation) accessible from the Left Drawer, including hidden feeders and dynamic voltage class breakdowns.\n2. Zero Duplicate Physical Tower Counting: Added non-destructive SQLite reconciliation tables (physical_towers, physical_tower_links, physical_tower_exclusions, feeder_dc_sc_verifications) with GPS proximity candidate detection, Review on Map, Confirm Same, and Keep Separate.\n3. Standardized PDF & Excel Exports + Line Width Refinement: Added multi-sheet Excel and A4 Landscape PDF exports for Feeder & Tower Abstract, plus 0.5 px minimum 230kV/110kV line width support in Settings.",
+  "releaseNotes": "1. Simplified Automatic Feeder & Tower Abstract: 3-section layout (Tower Abstract, Feeder-wise Details, Export) displaying 230kV/110kV DC & SC tower totals (Nos) and feeder-wise DC/SC breakdown with expandable tower locations.\n2. Feeder Master List Single Source of Truth & Abbreviation Matching: Matches all 29 Master Feeders across KML/GIS abbreviations (Kgdy, NLY, Kum, Exp, V.Koil, MYLD, TVR, Nidur) without inflating counts from Right Drawer.\n3. Automatic DC & LILO Detection (5m Threshold): Auto-detects overlapping same-voltage towers within 5m (including bend/curve towers) and LILO Line-In/Line-Out branches (e.g. 122/1 to 122/13) as DC while keeping parallel SC lines (>5m) and 230kV/110kV crossings separate SC.",
   "stableVersionIdentifier": "1.0.10",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 47,
-    "versionName": "1.0.46",
-    "releaseDate": "2026-12-06",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.46/app-release.apk",
-    "apkChecksum": "9751f538d1ef09ca9ea0e31c7b0d4f9783dd0ff961547eadd1198d42b19177b3",
-    "apkSize": "26.1 MB",
+    "versionCode": 48,
+    "versionName": "1.0.47",
+    "releaseDate": "2026-12-07",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.47/app-release.apk",
+    "apkChecksum": "32b7a16f85e537f256cce46d299a1105e923e7914ba24c0af2d447385d024c8c",
+    "apkSize": "26.2 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "1. Tension Tower Black-X Marker Design: Designated Tension Towers now render at 1.4x size with an orange fill, dark outer ring, white separation border, and bold centered black 'X' inside the selected Settings Marker Shape (Circle, Square, Ring, Triangle, Pin).\n2. Suspension Tower Distinction & Map Legend: Suspension Towers retain normal size, feeder-specific color, and no 'X' symbol; Map Legend updated to display the orange black-X marker for Tension Towers alongside Suspension Towers."
+    "releaseNotes": "1. Feeder & Tower Abstract Module: Added Feeder & Tower Abstract accessible from the Left Drawer.\n2. Zero Duplicate Physical Tower Counting & PDF/Excel Exports + 0.5 px Line Width refinement."
   }
 }
