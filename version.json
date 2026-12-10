@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 49,
-  "versionName": "1.0.48",
-  "releaseDate": "2026-12-08",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.48/app-release.apk",
-  "apkChecksum": "ad74dd79751890d2fa4a712cda325f7b22a3a2204b8ca443efb4539ca33685f4",
-  "apkSize": "26.4 MB",
+  "versionCode": 50,
+  "versionName": "1.0.49",
+  "releaseDate": "2026-12-10",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.49/app-release.apk",
+  "apkChecksum": "d24c4fa82050947364a5d8dc41c3151ea9c4fadc8f5f98d7cdd28779e806d02c",
+  "apkSize": "26.1 MB",
   "releaseStatus": "Active",
-  "releaseNotes": "1. Simplified Automatic Feeder & Tower Abstract: 3-section layout (Tower Abstract, Feeder-wise Details, Export) displaying 230kV/110kV DC & SC tower totals (Nos) and feeder-wise DC/SC breakdown with expandable tower locations.\n2. Feeder Master List Single Source of Truth & Abbreviation Matching: Matches all 29 Master Feeders across KML/GIS abbreviations (Kgdy, NLY, Kum, Exp, V.Koil, MYLD, TVR, Nidur) without inflating counts from Right Drawer.\n3. Automatic DC & LILO Detection (5m Threshold): Auto-detects overlapping same-voltage towers within 5m (including bend/curve towers) and LILO Line-In/Line-Out branches (e.g. 122/1 to 122/13) as DC while keeping parallel SC lines (>5m) and 230kV/110kV crossings separate SC.",
+  "releaseNotes": "1. Salient Features Module: Added Excel-like Salient Features screen (Abstract Summary + Feeders List) with View/Edit mode toggle, Undo/Redo, Add/Delete rows & columns, auto-recalculation, SQLite persistence, and .xlsx export.\n2. Live Theme Switching: Added Classic Teal (Default), Midnight Slate, and Warm Daylight Mist themes in Settings with instant app-wide switching and high-contrast dialogs.\n3. Draw Line & Line Width Fixes: Independent Single/Double Line persistence per segment across restarts, plus 0.25 px and 0.50 px line width support for 230kV & 110kV lines.\n4. Feeders List & Crossings Refinements: Sequential sl_no renumbering after feeder deletion, Back/Close confirmation dialog after Crossing verification, District Boundaries & Crossings layers OFF by default on launch, and English-only UI.",
   "stableVersionIdentifier": "1.0.10",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 48,
-    "versionName": "1.0.47",
-    "releaseDate": "2026-12-07",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.47/app-release.apk",
-    "apkChecksum": "32b7a16f85e537f256cce46d299a1105e923e7914ba24c0af2d447385d024c8c",
-    "apkSize": "26.2 MB",
+    "versionCode": 49,
+    "versionName": "1.0.48",
+    "releaseDate": "2026-12-08",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v1.0.48/app-release.apk",
+    "apkChecksum": "ad74dd79751890d2fa4a712cda325f7b22a3a2204b8ca443efb4539ca33685f4",
+    "apkSize": "26.4 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "1. Feeder & Tower Abstract Module: Added Feeder & Tower Abstract accessible from the Left Drawer.\n2. Zero Duplicate Physical Tower Counting & PDF/Excel Exports + 0.5 px Line Width refinement."
+    "releaseNotes": "1. Simplified Automatic Feeder & Tower Abstract.\n2. Feeder Master List Single Source of Truth & Abbreviation Matching.\n3. Automatic DC & LILO Detection (5m Threshold)."
   }
 }
