@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 56,
-  "versionName": "2.0.2",
+  "versionCode": 57,
+  "versionName": "2.0.3",
   "releaseDate": "2026-12-20",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.2/app-release.apk",
-  "apkChecksum": "7db74a8be6f119c6b0dcb7da5b824cd97f7810e3ea1ec3e67bd71fe48f4236c0",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.3/app-release.apk",
+  "apkChecksum": "13088d2600a3d940d23d82df03976b0491d1f9ddefb9d3ca2f6ffe83993fa6de",
   "apkSize": "26.4 MB",
   "releaseStatus": "Stable",
-  "releaseNotes": "Trans-Lines GIS v2.0.2:\n1. Per-Tower Draw Line Anchoring & Link Dots: Independent Left / Center / Right edge placement per tower marker with subtle hidden-until-tap link dots, visual drawing direction alignment, and SQLite persistence.\n2. Tap-to-View & Inline Edit Line: Tap any saved line in the Right Feeder Drawer to frame start-to-end on the map with a glowing highlight, rename, toggle Single/Double line, adjust per-span edges, or edit points.\n3. Active Feeder Z-Order Priority: Selected feeder markers and tower labels always render cleanly on top of overlapping feeders.",
-  "stableVersionIdentifier": "2.0.2",
+  "releaseNotes": "Trans-Lines GIS v2.0.3:\n1. Hybrid Draw Line Placement (5-Chip Span Selector): Choose C, L→L, R→R, L→R, or R→L spans plus ⇄ Flip directly in the Draw Line banner.\n2. Live Anchor Dots on Selected Towers: Tap any of the 3 crisp anchor dots (Left / Center / Right) on any selected tower to override its exact attachment point dot-to-dot.\n3. Accidental Double-Back Guard: Prevents accidental A → B → A return taps with a subtle Undo reminder.",
+  "stableVersionIdentifier": "2.0.3",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 55,
-    "versionName": "2.0.1",
-    "releaseDate": "2026-12-17",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.1/app-release.apk",
-    "apkChecksum": "c828a94ecfa5bc7223dde12c04f3b13cbe101b804a3dd8de983b0f9e9883f055",
+    "versionCode": 56,
+    "versionName": "2.0.2",
+    "releaseDate": "2026-12-20",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.2/app-release.apk",
+    "apkChecksum": "7db74a8be6f119c6b0dcb7da5b824cd97f7810e3ea1ec3e67bd71fe48f4236c0",
     "apkSize": "26.4 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "Trans-Lines GIS v2.0.1: Salient Features Excel (.xlsx) Import & Export, Merge/Unmerge & fx Calc, Dynamic Work Categories & Compact UI."
+    "releaseNotes": "Trans-Lines GIS v2.0.2: Per-Tower Draw Line Anchoring, Tap-to-View & Inline Edit Line, Active Feeder Z-Order Priority."
   }
 }
