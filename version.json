@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 57,
-  "versionName": "2.0.3",
-  "releaseDate": "2026-12-20",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.3/app-release.apk",
-  "apkChecksum": "13088d2600a3d940d23d82df03976b0491d1f9ddefb9d3ca2f6ffe83993fa6de",
+  "versionCode": 58,
+  "versionName": "2.0.4",
+  "releaseDate": "2026-12-21",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.4/app-release.apk",
+  "apkChecksum": "fe934a5a689a479cbb22734962019085961ea81729a51b23de9371efbe81d0d8",
   "apkSize": "26.4 MB",
   "releaseStatus": "Stable",
-  "releaseNotes": "Trans-Lines GIS v2.0.3:\n1. Hybrid Draw Line Placement (5-Chip Span Selector): Choose C, L→L, R→R, L→R, or R→L spans plus ⇄ Flip directly in the Draw Line banner.\n2. Live Anchor Dots on Selected Towers: Tap any of the 3 crisp anchor dots (Left / Center / Right) on any selected tower to override its exact attachment point dot-to-dot.\n3. Accidental Double-Back Guard: Prevents accidental A → B → A return taps with a subtle Undo reminder.",
-  "stableVersionIdentifier": "2.0.3",
+  "releaseNotes": "Trans-Lines GIS v2.0.4:\n1. Exact Miter-Join Corner Offsets: Parallel edge-offset lines (L→L, R→R) now use exact miter-join intersections in local isotropic coordinates so sharp 90° bends maintain a uniform perpendicular gap without pinching at corners.\n2. Hybrid Draw Line Placement: 5-chip span selector (C, L→L, R→R, L→R, R→L), ⇄ Flip, live per-vertex anchor dots, and double-back guard.",
+  "stableVersionIdentifier": "2.0.4",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 56,
-    "versionName": "2.0.2",
+    "versionCode": 57,
+    "versionName": "2.0.3",
     "releaseDate": "2026-12-20",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.2/app-release.apk",
-    "apkChecksum": "7db74a8be6f119c6b0dcb7da5b824cd97f7810e3ea1ec3e67bd71fe48f4236c0",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.3/app-release.apk",
+    "apkChecksum": "13088d2600a3d940d23d82df03976b0491d1f9ddefb9d3ca2f6ffe83993fa6de",
     "apkSize": "26.4 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "Trans-Lines GIS v2.0.2: Per-Tower Draw Line Anchoring, Tap-to-View & Inline Edit Line, Active Feeder Z-Order Priority."
+    "releaseNotes": "Trans-Lines GIS v2.0.3: Hybrid Draw Line Placement (5-Chip Span Selector, Live Anchor Dots, Double-Back Guard)."
   }
 }
