@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 60,
-  "versionName": "2.0.6",
+  "versionCode": 61,
+  "versionName": "2.0.7",
   "releaseDate": "2026-12-22",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.6/app-release.apk",
-  "apkChecksum": "f50e508ee21250ac7a3e720f31ecf27a902050098a07c0957102db20c9cdc9ae",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.7/app-release.apk",
+  "apkChecksum": "da77469d6a79252af6cc8ec4e125d46c6ba0d867c44f02b25913398a13417ddf",
   "apkSize": "26.4 MB",
   "releaseStatus": "Stable",
-  "releaseNotes": "Trans-Lines GIS v2.0.6:\n1. Fault Site Photos (Camera & Gallery): Attach up to 5 compressed site photos per fault inspection, preview fullscreen, view photo counts in Fault History, and embed them cleanly in PDF & JPEG reports.\n2. Line Man Notes in All Exports: Line Man Notes now appear alongside Inspector Remarks in PDF, JPEG, and Excel (.xlsx) Fault Inspection reports.",
-  "stableVersionIdentifier": "2.0.6",
+  "releaseNotes": "Trans-Lines GIS v2.0.7:\n1. Crystal-Clear Fault PDF Photos (Page 2+): Fault site photographs now start cleanly on Page 2 in large, orientation-aware 2-column cards (and centered 340x360 pt for odd last photos) with 1600 px / 88% JPEG clarity.\n2. Clean PDF Typography: Normalized arrows, dashes, and dots to ASCII-safe characters so zero missing-glyph boxes appear in PDF exports.",
+  "stableVersionIdentifier": "2.0.7",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 59,
-    "versionName": "2.0.5",
-    "releaseDate": "2026-12-21",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.5/app-release.apk",
-    "apkChecksum": "533628b16157df3315f6512e8fe34c8fcf4e565cb11a9db66075473c267bcf62",
+    "versionCode": 60,
+    "versionName": "2.0.6",
+    "releaseDate": "2026-12-22",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.6/app-release.apk",
+    "apkChecksum": "f50e508ee21250ac7a3e720f31ecf27a902050098a07c0957102db20c9cdc9ae",
     "apkSize": "26.4 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "Trans-Lines GIS v2.0.5: Smooth 60 fps Teardrop Drag Handle, Center Selected Marker on Tap, Exact Miter-Join Corner Offsets."
+    "releaseNotes": "Trans-Lines GIS v2.0.6: Fault Site Photos (Camera & Gallery) and Line Man Notes in PDF, JPEG & Excel reports."
   }
 }
