@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 62,
-  "versionName": "2.0.8",
+  "versionCode": 63,
+  "versionName": "2.0.9",
   "releaseDate": "2026-12-28",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.8/app-release.apk",
-  "apkChecksum": "afb16e53eab94139a05adfd126a1d1c3f8a244d97088053cf3fa5a6fc4f30a89",
-  "apkSize": "23.2 MB",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.9/app-release.apk",
+  "apkChecksum": "9a84d51bccbfb4bc35bc1195faba7f3ca29002abddf8aadc15a045b4a13fdbdb",
+  "apkSize": "23.3 MB",
   "releaseStatus": "Stable",
-  "releaseNotes": "Trans-Lines GIS v2.0.8 (23.2 MB ARM):\n1. Tripping & Breakdown Register (Isolated DB): New Left Drawer module backed by a dedicated SQLite database (tripping_breakdown.db) with Backup/Share/Restore DB (PRAGMA integrity_check validated), completely isolated from main GIS map backups.\n2. Dark-Teal Entry Form & Register Screen: TRIPPING/BREAKDOWN toggle, master feeders dropdown + custom input, overnight-safe auto-calculated Feeder Outage, Consumer Interruption quick chips, Monthly / Date Range / All Records filters, and feeder-wise summary strip.\n3. Exact Two-Page TANTRANSCO PDF & 3-Sheet Excel Export: A4 Landscape PDF (Page 1 TRIPPING, Page 2 BREAKDOWN with merged headers, ASCII-safe typography, auto-pagination) and OpenXML .xlsx workbook (TRIPPING, BREAKDOWN, Summary sheets).\n4. Smaller Download (23.2 MB): ARM-only (arm64-v8a + armeabi-v7a), compressed native libraries, and optimized icons.",
-  "stableVersionIdentifier": "2.0.7",
+  "releaseNotes": "Trans-Lines GIS v2.0.9 (23.3 MB ARM):\n1. Offline WhatsApp Message Auto-Fill Parser: Tap 'Paste WhatsApp Message' at the top of the Tripping & Breakdown entry form to paste 1 or 2 substation messages together (100% offline).\n2. Smart Real TANTRANSCO Parsing: Strips *bold* markdown & chat prefixes, normalizes station typos/aliases (Kadalagudy/KGDY, V.Koil, MYLD, TVR, NLY, etc.), handles reversed '@ HH:mmhrs. / DD.MM.YYYY' dates, matches feeders bidirectionally (A-B / B-A), separates dual-end & [Test Charge] relay blocks (M1/M2), and cleans OCR distance gaps.\n3. Accurate Breakdown & Review Highlights: Ignores boilerplate 'Broken conductor' in Annunciation panels, never confuses 'Test charged' or 'LC issued' with final charging time, excludes salutations/closings, shows a crisp summary pill, collapsible raw message preview, and subtle amber highlights on fields needing review.",
+  "stableVersionIdentifier": "2.0.8",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 61,
-    "versionName": "2.0.7",
-    "releaseDate": "2026-12-22",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.7/app-release.apk",
-    "apkChecksum": "da77469d6a79252af6cc8ec4e125d46c6ba0d867c44f02b25913398a13417ddf",
-    "apkSize": "26.4 MB",
+    "versionCode": 62,
+    "versionName": "2.0.8",
+    "releaseDate": "2026-12-28",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.8/app-release.apk",
+    "apkChecksum": "afb16e53eab94139a05adfd126a1d1c3f8a244d97088053cf3fa5a6fc4f30a89",
+    "apkSize": "23.2 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "Trans-Lines GIS v2.0.7:\n1. Crystal-Clear Fault PDF Photos (Page 2+): Fault site photographs now start cleanly on Page 2 in large, orientation-aware 2-column cards (and centered 340x360 pt for odd last photos) with 1600 px / 88% JPEG clarity.\n2. Clean PDF Typography: Normalized arrows, dashes, and dots to ASCII-safe characters so zero missing-glyph boxes appear in PDF exports."
+    "releaseNotes": "Trans-Lines GIS v2.0.8 (23.2 MB ARM): Tripping & Breakdown Register with isolated SQLite DB (tripping_breakdown.db), dark-teal entry form & register screen, and exact two-page TANTRANSCO PDF & 3-sheet Excel reports."
   }
 }
