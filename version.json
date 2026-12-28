@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 63,
-  "versionName": "2.0.9",
+  "versionCode": 64,
+  "versionName": "2.0.10",
   "releaseDate": "2026-12-28",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.9/app-release.apk",
-  "apkChecksum": "9a84d51bccbfb4bc35bc1195faba7f3ca29002abddf8aadc15a045b4a13fdbdb",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.10/app-release.apk",
+  "apkChecksum": "158fa1f11038eb0d384483ed4a5ef147c5680101a3a2cafb70716730430ad188",
   "apkSize": "23.3 MB",
   "releaseStatus": "Stable",
-  "releaseNotes": "Trans-Lines GIS v2.0.9 (23.3 MB ARM):\n1. Offline WhatsApp Message Auto-Fill Parser: Tap 'Paste WhatsApp Message' at the top of the Tripping & Breakdown entry form to paste 1 or 2 substation messages together (100% offline).\n2. Smart Real TANTRANSCO Parsing: Strips *bold* markdown & chat prefixes, normalizes station typos/aliases (Kadalagudy/KGDY, V.Koil, MYLD, TVR, NLY, etc.), handles reversed '@ HH:mmhrs. / DD.MM.YYYY' dates, matches feeders bidirectionally (A-B / B-A), separates dual-end & [Test Charge] relay blocks (M1/M2), and cleans OCR distance gaps.\n3. Accurate Breakdown & Review Highlights: Ignores boilerplate 'Broken conductor' in Annunciation panels, never confuses 'Test charged' or 'LC issued' with final charging time, excludes salutations/closings, shows a crisp summary pill, collapsible raw message preview, and subtle amber highlights on fields needing review.",
-  "stableVersionIdentifier": "2.0.8",
+  "releaseNotes": "Trans-Lines GIS v2.0.10 (23.3 MB ARM):\n1. Floating Base Map Quick Switcher: Compact circular Base Map button directly above the Current Location button opens a horizontal 4-tile popup (Road, Satellite, Hybrid, OSM) with custom mini-map swatches, yellow active border, checkmark badge, and haptic feedback.\n2. Base Map Persistence & Auto-Dismiss: Selected base map now persists across app restarts (SharedPreferences) and the popup closes cleanly on map tap, pan/zoom, or active drawing/measure modes.\n3. Streamlined GIS Layer & Map Manager: Removed the duplicate vertical BASE MAP ENGINE list so all 5 independent GIS overlay toggles fit comfortably without scrolling, plus a compact tip pointing to the quick switcher.",
+  "stableVersionIdentifier": "2.0.9",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 62,
-    "versionName": "2.0.8",
+    "versionCode": 63,
+    "versionName": "2.0.9",
     "releaseDate": "2026-12-28",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.8/app-release.apk",
-    "apkChecksum": "afb16e53eab94139a05adfd126a1d1c3f8a244d97088053cf3fa5a6fc4f30a89",
-    "apkSize": "23.2 MB",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.9/app-release.apk",
+    "apkChecksum": "9a84d51bccbfb4bc35bc1195faba7f3ca29002abddf8aadc15a045b4a13fdbdb",
+    "apkSize": "23.3 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "Trans-Lines GIS v2.0.8 (23.2 MB ARM): Tripping & Breakdown Register with isolated SQLite DB (tripping_breakdown.db), dark-teal entry form & register screen, and exact two-page TANTRANSCO PDF & 3-sheet Excel reports."
+    "releaseNotes": "Trans-Lines GIS v2.0.9 (23.3 MB ARM): Offline WhatsApp Message Auto-Fill Parser for Tripping & Breakdown Register supporting real TANTRANSCO formats, reversed date/time, dual-end & test-charge blocks, and review highlights."
   }
 }
