@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 64,
-  "versionName": "2.0.10",
-  "releaseDate": "2026-12-28",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.10/app-release.apk",
-  "apkChecksum": "158fa1f11038eb0d384483ed4a5ef147c5680101a3a2cafb70716730430ad188",
-  "apkSize": "23.3 MB",
+  "versionCode": 65,
+  "versionName": "2.0.11",
+  "releaseDate": "2026-12-30",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.11/app-release.apk",
+  "apkChecksum": "7645424a5abc839f3d5c0c965c0aa58216260a91444d50919475fd4ee6df5b98",
+  "apkSize": "23.4 MB",
   "releaseStatus": "Stable",
-  "releaseNotes": "Trans-Lines GIS v2.0.10 (23.3 MB ARM):\n1. Floating Base Map Quick Switcher: Compact circular Base Map button directly above the Current Location button opens a horizontal 4-tile popup (Road, Satellite, Hybrid, OSM) with custom mini-map swatches, yellow active border, checkmark badge, and haptic feedback.\n2. Base Map Persistence & Auto-Dismiss: Selected base map now persists across app restarts (SharedPreferences) and the popup closes cleanly on map tap, pan/zoom, or active drawing/measure modes.\n3. Streamlined GIS Layer & Map Manager: Removed the duplicate vertical BASE MAP ENGINE list so all 5 independent GIS overlay toggles fit comfortably without scrolling, plus a compact tip pointing to the quick switcher.",
-  "stableVersionIdentifier": "2.0.9",
+  "releaseNotes": "Trans-Lines GIS v2.0.11 (23.4 MB ARM):\n1. Restored Tension Tower Module (v2.0.7 compatible): Added markers.is_tension_tower schema & idempotent migration, TensionTowerSelectionScreen, RightFeederDrawer 'Tension Towers' menu, MarkerOptionsSheet toggle, Settings contrast color picker, 1.4x orange black-X marker design (all 5 MarkerShapes), and Map Legend Tower Types section.\n2. Full-Screen RouteSequenceScreen: Compact 54 px rows showing 10+ towers simultaneously with MAIN/LINE IN/LINE OUT/A-END/B-END badges, >2.0 km leg jump warning highlight, Duplicate/Reuse action, live search bar, and sticky bottom bar (Reuse / Add Tower, Reverse, Done).\n3. Cumulative Fault Distance Fix & Route Audit Validation: Fixed LILO/Return Loop fault distance reporting true cumulative distance from A-End (e.g., 12.20 km instead of leg-local excess) and lowered >2.0 km consecutive gap warning threshold with full wrapped notices.\n4. LINE IN / LINE OUT Leg Badges & Mobile UI Fixes: Added cyan LINE IN / amber-orange LINE OUT badges across map banner, map fault balloon, FaultResultScreen, FaultHistoryScreen, and PDF/JPEG/Excel exports (ASCII-safe PDF), plus fixed 360-412 px clipping in Route Verification modal.",
+  "stableVersionIdentifier": "2.0.10",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 63,
-    "versionName": "2.0.9",
+    "versionCode": 64,
+    "versionName": "2.0.10",
     "releaseDate": "2026-12-28",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.9/app-release.apk",
-    "apkChecksum": "9a84d51bccbfb4bc35bc1195faba7f3ca29002abddf8aadc15a045b4a13fdbdb",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.10/app-release.apk",
+    "apkChecksum": "158fa1f11038eb0d384483ed4a5ef147c5680101a3a2cafb70716730430ad188",
     "apkSize": "23.3 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "Trans-Lines GIS v2.0.9 (23.3 MB ARM): Offline WhatsApp Message Auto-Fill Parser for Tripping & Breakdown Register supporting real TANTRANSCO formats, reversed date/time, dual-end & test-charge blocks, and review highlights."
+    "releaseNotes": "Trans-Lines GIS v2.0.10 (23.3 MB ARM):\n1. Floating Base Map Quick Switcher: Compact circular Base Map button directly above the Current Location button opens a horizontal 4-tile popup (Road, Satellite, Hybrid, OSM) with custom mini-map swatches, yellow active border, checkmark badge, and haptic feedback.\n2. Base Map Persistence & Auto-Dismiss: Selected base map now persists across app restarts (SharedPreferences) and the popup closes cleanly on map tap, pan/zoom, or active drawing/measure modes.\n3. Streamlined GIS Layer & Map Manager: Removed the duplicate vertical BASE MAP ENGINE list so all 5 independent GIS overlay toggles fit comfortably without scrolling, plus a compact tip pointing to the quick switcher."
   }
 }
