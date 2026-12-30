@@ -1,0 +1,71 @@
+name: Publish OTA Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag (e.g. v2.0.11)'
+        required: true
+        type: string
+      title:
+        description: 'Release title'
+        required: true
+        type: string
+      staging_branch:
+        description: 'Temporary orphan branch holding app-release.apk, version.json, and optional release_notes.md'
+        required: true
+        type: string
+      delete_staging_branch:
+        description: 'Delete the staging branch after publishing'
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    name: Upload Release Assets
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout staging branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.staging_branch }}
+
+      - name: Verify release assets
+        run: |
+          test -f app-release.apk
+          test -f version.json
+          ls -lh app-release.apk version.json
+          sha256sum app-release.apk
+
+      - name: Create or update GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          TITLE: ${{ inputs.title }}
+        run: |
+          if [ -f release_notes.md ]; then
+            NOTES_FLAG=(--notes-file release_notes.md)
+          else
+            NOTES_FLAG=(--notes "Trans-Lines GIS $TAG OTA Release")
+          fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" app-release.apk version.json --clobber
+            gh release edit "$TAG" --title "$TITLE" "${NOTES_FLAG[@]}"
+          else
+            gh release create "$TAG" app-release.apk version.json --title "$TITLE" "${NOTES_FLAG[@]}"
+          fi
+
+      - name: Delete staging branch
+        if: ${{ inputs.delete_staging_branch }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: ${{ inputs.staging_branch }}
+        run: |
+          if [ "$BRANCH" != "main" ] && [ "$BRANCH" != "master" ]; then
+            gh api -X DELETE "repos/${{ github.repository }}/git/refs/heads/${BRANCH}" || true
+          fi
