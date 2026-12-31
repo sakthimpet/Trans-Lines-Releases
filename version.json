@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 67,
-  "versionName": "2.0.13",
-  "releaseDate": "2026-12-30",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.13/app-release.apk",
-  "apkChecksum": "3e5aac9bff61e98b742eb1277e5e2daa7866f0d723f0501112a66b1bc0a9ab9f",
+  "versionCode": 68,
+  "versionName": "2.0.14",
+  "releaseDate": "2026-12-31",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.14/app-release.apk",
+  "apkChecksum": "f9a706eb3bafe6ef89268bfba06c6e88d8031c24def7dfbc44240cb4c64e2f3f",
   "apkSize": "23.4 MB",
   "releaseStatus": "Stable",
-  "releaseNotes": "Trans-Lines GIS v2.0.13 (23.4 MB ARM):\n1. Restored Original Map Polyline Widths: Reverted the v1.0.29/v1.0.31 width boost, 3.0 px floor clamp, and outer borderStrokeWidth casings so 230kV (3.5 px) and 110kV (2.5 px) feeders honor Settings defaults directly without bloated thickness, DC parallel lines use (strokeWidth * 0.85).clamp(2.0, 8.0), and DC draw-line preview has no border stroke. Preserves per-feeder color coding (folder.color) and zoom-scaled DC separation.\n2. LINE OUT Fault-Leg Detection & Cumulative Distance Fix (Return Loop / LILO): Fixed FaultCalculationService.calculateLiloFault clamping Relay A into LINE IN (e.g., 34.0 km falsely showing Exactly at 10/49, LINE IN, Cum.Dist 14.63 km, Beyond Last Tower by 0.00 km). Now walks full ordered route_config.occurrences (0..N-1) without deduplicating repeated markers, advances Relay A/B across all 4 sequential LILO legs in legacy mode, classifies MAIN / LINE IN / LINE OUT strictly by occurrence index against entryIndex/peakIndex/rejoinIndex, and reports true cumulative fault distance.\n3. Fault Result & Candidate Section Fixes: Fixed Previous/Next Tower Cum.Dist rows in FaultResultScreen to look up distances by occurrence index (never first LINE IN occurrence), added FaultLegBadge & Cum.Dist to Plausible Candidate Sections, and suppressed false 'Beyond Last Tower by 0.00 km' when excess <= 0.01 km.\n4. Regression Guardrail: Added REGRESSION_CHECKLIST.md documenting baseline map polyline stroke widths and core v2.0.11 features, plus 4 new V.Koil-Thiruvengadu Return Loop unit tests (44/44 fault tests passing, 0 analyzer errors).",
-  "stableVersionIdentifier": "2.0.11",
+  "releaseNotes": "Trans-Lines GIS v2.0.14 (23.4 MB ARM):\n1. Per-Feeder Color Coding in Multiple Feeders Bottom Sheet: Each overlapping-tower card now displays its real map polyline color (folder.color) via a 5 px vertical left color accent bar, matching subtle tinted border/background, and an 11 px circular color dot beside the feeder name while keeping the compact high-contrast voltage badge (110 kV / 230 kV).\n2. DC Parallel Line Tight-Zoom Offset Fix: Lowered visualOffsetMetersForZoom defaults (targetPixels: 3.5, minMeters: 0.5) so Double Circuit tracks stay tightly anchored around tower dots (~7 px total separation) even at tight 50 m views without drifting off the tower coordinate.\n3. DC Branch & T-Tap Junction Joining: Added GeodesicMath.generateJoinedParallelPolylines (batched per feeder) so perpendicular/angled T-junction branches (42 -> 42/1 -> 43 + branch 42/1 -> 42/2) terminate cleanly on the facing main DC track and split continuations share exact mitered corner endpoints with zero floating dead ends.\n4. Verified Quality: Preserves all REGRESSION_CHECKLIST.md items (3.5 px 230kV / 2.5 px 110kV widths, no casing, Tension Tower, RouteSequenceScreen, LINE IN/OUT badges, Base Map quick switcher). 329/329 tests passing, 0 analyzer errors.",
+  "stableVersionIdentifier": "2.0.13",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 65,
-    "versionName": "2.0.11",
+    "versionCode": 67,
+    "versionName": "2.0.13",
     "releaseDate": "2026-12-30",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.11/app-release.apk",
-    "apkChecksum": "7645424a5abc839f3d5c0c965c0aa58216260a91444d50919475fd4ee6df5b98",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.13/app-release.apk",
+    "apkChecksum": "3e5aac9bff61e98b742eb1277e5e2daa7866f0d723f0501112a66b1bc0a9ab9f",
     "apkSize": "23.4 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "Trans-Lines GIS v2.0.11 (23.4 MB ARM):\n1. Restored Tension Tower Module (v2.0.7 compatible): Added markers.is_tension_tower schema & idempotent migration, TensionTowerSelectionScreen, RightFeederDrawer 'Tension Towers' menu, MarkerOptionsSheet toggle, Settings contrast color picker, 1.4x orange black-X marker design (all 5 MarkerShapes), and Map Legend Tower Types section.\n2. Full-Screen RouteSequenceScreen: Compact 54 px rows showing 10+ towers simultaneously with MAIN/LINE IN/LINE OUT/A-END/B-END badges, >2.0 km leg jump warning highlight, Duplicate/Reuse action, live search bar, and sticky bottom bar (Reuse / Add Tower, Reverse, Done).\n3. Cumulative Fault Distance Fix & Route Audit Validation: Fixed LILO/Return Loop fault distance reporting true cumulative distance from A-End (e.g., 12.20 km instead of leg-local excess) and lowered >2.0 km consecutive gap warning threshold with full wrapped notices.\n4. LINE IN / LINE OUT Leg Badges & Mobile UI Fixes: Added cyan LINE IN / amber-orange LINE OUT badges across map banner, map fault balloon, FaultResultScreen, FaultHistoryScreen, and PDF/JPEG/Excel exports (ASCII-safe PDF), plus fixed 360-412 px clipping in Route Verification modal."
+    "releaseNotes": "Trans-Lines GIS v2.0.13 (23.4 MB ARM):\n1. Restored Original Map Polyline Widths: Reverted the v1.0.29/v1.0.31 width boost, 3.0 px floor clamp, and outer borderStrokeWidth casings so 230kV (3.5 px) and 110kV (2.5 px) feeders honor Settings defaults directly without bloated thickness, DC parallel lines use (strokeWidth * 0.85).clamp(2.0, 8.0), and DC draw-line preview has no border stroke. Preserves per-feeder color coding (folder.color) and zoom-scaled DC separation.\n2. LINE OUT Fault-Leg Detection & Cumulative Distance Fix (Return Loop / LILO): Fixed FaultCalculationService.calculateLiloFault clamping Relay A into LINE IN (e.g., 34.0 km falsely showing Exactly at 10/49, LINE IN, Cum.Dist 14.63 km, Beyond Last Tower by 0.00 km). Now walks full ordered route_config.occurrences (0..N-1) without deduplicating repeated markers, advances Relay A/B across all 4 sequential LILO legs in legacy mode, classifies MAIN / LINE IN / LINE OUT strictly by occurrence index against entryIndex/peakIndex/rejoinIndex, and reports true cumulative fault distance.\n3. Fault Result & Candidate Section Fixes: Fixed Previous/Next Tower Cum.Dist rows in FaultResultScreen to look up distances by occurrence index (never first LINE IN occurrence), added FaultLegBadge & Cum.Dist to Plausible Candidate Sections, and suppressed false 'Beyond Last Tower by 0.00 km' when excess <= 0.01 km.\n4. Regression Guardrail: Added REGRESSION_CHECKLIST.md documenting baseline map polyline stroke widths and core v2.0.11 features, plus 4 new V.Koil-Thiruvengadu Return Loop unit tests (44/44 fault tests passing, 0 analyzer errors)."
   }
 }
