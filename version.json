@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 69,
-  "versionName": "2.0.15",
+  "versionCode": 70,
+  "versionName": "2.0.16",
   "releaseDate": "2026-12-31",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.15/app-release.apk",
-  "apkChecksum": "5602a2411efc43637c7c7602bff15a07a794a8f28a36710323b753d6c080c71c",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.16/app-release.apk",
+  "apkChecksum": "613b756a482e27218e240f83bf5e7373c066009ef79b8108a4431d227fcda6dc",
   "apkSize": "23.4 MB",
   "releaseStatus": "Stable",
-  "releaseNotes": "Trans-Lines GIS v2.0.15 (23.4 MB ARM):\n1. Surgical Restore of v2.0.5 Polyline & DC Parallel Line Rendering: Restored geodesic_math.dart (visualOffsetMetersForZoom targetPixels: 4.0, minMeters: 3.5, maxMeters: 350.0; removed generateJoinedParallelPolylines), feeder polyline rendering block (selected/unselected widths, casingColor/casingWidth, DC clamp 2.5..8.0, per-line generateParallelPolylines), DC draw-line preview borders, and double_circuit_rendering_test.dart verbatim from v2.0.5 (6682f1a).\n2. Locked Regression Guardrail: Updated REGRESSION_CHECKLIST.md to lock polyline & DC offset rendering to the v2.0.5 implementation (do not modify without user approval).\n3. All Post-v2.0.5 Features Preserved: Tension Tower module, Floating Base Map quick switcher (Road | Satellite | Hybrid | OSM), RouteSequenceScreen & Route Verification modal fixes, LINE IN / LINE OUT badges & Return Loop cumulative fault fixes, Fault Site Photos & Line Man Notes, separate tripping_breakdown.db & exports, per-feeder color coding on map AND overlapping-feeders bottom sheet (5 px accent bar + 11 px dot), and smooth teardrop drag handle / center-on-tap.\n4. Verified: 327/327 tests passing, 0 analyzer errors.",
-  "stableVersionIdentifier": "2.0.14",
+  "releaseNotes": "Trans-Lines GIS v2.0.16 (23.4 MB ARM):\n1. Fine-Grained 0.1 px Line-Width Controls: Updated 230kV Line Width and 110kV Line Width sliders in Settings to min 0.1, max 8.0, divisions 79 (exact 0.1 px steps: 0.1, 0.2, 0.3, ... 8.0) with compact +/- 0.1 px stepper buttons and safe clamping for legacy persisted values > 8.0. AppSettings defaults remain 3.5 px (230kV) and 2.5 px (110kV).\n2. Unclamped Thin-Line Map Rendering: Removed hard 3.0 / 3.5 / 2.5 px floor clamps so thin user widths (0.1, 0.2, 0.5, 1.0, 1.5, 2.0 px) render accurately (safe clamp 0.1..10.0), DC parallel lines scale proportionally down to 0.1 px, and outer dark casing is disabled below 1.5 px (gentle scaling above 1.5 px).\n3. Preserved v2.0.5 DC Geometry & All Post-v2.0.5 Features: Per-line generateParallelPolylines and visualOffsetMetersForZoom remain locked to v2.0.5, and all REGRESSION_CHECKLIST.md features (Tension Tower, Base Map quick switcher, RouteSequenceScreen, LINE IN/OUT badges & Return Loop fix, Fault Site Photos & Notes, tripping_breakdown.db, per-feeder color coding on map & overlapping-feeders sheet) are untouched.\n4. Verified: 330/330 tests passing (including new line_width_control_test.dart), 0 analyzer errors.",
+  "stableVersionIdentifier": "2.0.15",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 68,
-    "versionName": "2.0.14",
+    "versionCode": 69,
+    "versionName": "2.0.15",
     "releaseDate": "2026-12-31",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.14/app-release.apk",
-    "apkChecksum": "f9a706eb3bafe6ef89268bfba06c6e88d8031c24def7dfbc44240cb4c64e2f3f",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.15/app-release.apk",
+    "apkChecksum": "5602a2411efc43637c7c7602bff15a07a794a8f28a36710323b753d6c080c71c",
     "apkSize": "23.4 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "Trans-Lines GIS v2.0.14 (23.4 MB ARM):\n1. Per-Feeder Color Coding in Multiple Feeders Bottom Sheet: Each overlapping-tower card now displays its real map polyline color (folder.color) via a 5 px vertical left color accent bar, matching subtle tinted border/background, and an 11 px circular color dot beside the feeder name while keeping the compact high-contrast voltage badge (110 kV / 230 kV).\n2. DC Parallel Line Tight-Zoom Offset Fix: Lowered visualOffsetMetersForZoom defaults (targetPixels: 3.5, minMeters: 0.5) so Double Circuit tracks stay tightly anchored around tower dots (~7 px total separation) even at tight 50 m views without drifting off the tower coordinate.\n3. DC Branch & T-Tap Junction Joining: Added GeodesicMath.generateJoinedParallelPolylines (batched per feeder) so perpendicular/angled T-junction branches (42 -> 42/1 -> 43 + branch 42/1 -> 42/2) terminate cleanly on the facing main DC track and split continuations share exact mitered corner endpoints with zero floating dead ends.\n4. Verified Quality: Preserves all REGRESSION_CHECKLIST.md items (3.5 px 230kV / 2.5 px 110kV widths, no casing, Tension Tower, RouteSequenceScreen, LINE IN/OUT badges, Base Map quick switcher). 329/329 tests passing, 0 analyzer errors."
+    "releaseNotes": "Trans-Lines GIS v2.0.15 (23.4 MB ARM):\n1. Surgical Restore of v2.0.5 Polyline & DC Parallel Line Rendering: Restored geodesic_math.dart (visualOffsetMetersForZoom targetPixels: 4.0, minMeters: 3.5, maxMeters: 350.0; removed generateJoinedParallelPolylines), feeder polyline rendering block (selected/unselected widths, casingColor/casingWidth, DC clamp 2.5..8.0, per-line generateParallelPolylines), DC draw-line preview borders, and double_circuit_rendering_test.dart verbatim from v2.0.5 (6682f1a).\n2. Locked Regression Guardrail: Updated REGRESSION_CHECKLIST.md to lock polyline & DC offset rendering to the v2.0.5 implementation (do not modify without user approval).\n3. All Post-v2.0.5 Features Preserved: Tension Tower module, Floating Base Map quick switcher (Road | Satellite | Hybrid | OSM), RouteSequenceScreen & Route Verification modal fixes, LINE IN / LINE OUT badges & Return Loop cumulative fault fixes, Fault Site Photos & Line Man Notes, separate tripping_breakdown.db & exports, per-feeder color coding on map AND overlapping-feeders bottom sheet (5 px accent bar + 11 px dot), and smooth teardrop drag handle / center-on-tap.\n4. Verified: 327/327 tests passing, 0 analyzer errors."
   }
 }
