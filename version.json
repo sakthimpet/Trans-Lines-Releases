@@ -1,24 +1,24 @@
 {
   "applicationId": "com.example.tantransco_lines",
   "appName": "Trans-Lines GIS",
-  "versionCode": 76,
-  "versionName": "2.0.22",
-  "releaseDate": "2026-12-31",
-  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.22/app-release.apk",
-  "apkChecksum": "e736caa37b5687f62f4072cad4764a5509be8f452232e8ea4409b951a8463fcd",
-  "apkSize": "23.4 MB",
+  "versionCode": 77,
+  "versionName": "2.0.23",
+  "releaseDate": "2027-01-01",
+  "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.23/app-release.apk",
+  "apkChecksum": "d8428f45fb8a702bcdb12e0c5f5a8251861435c505cf73c3258ebc8c9081ab4b",
+  "apkSize": "23.5 MB",
   "releaseStatus": "Stable",
-  "releaseNotes": "Trans-Lines GIS v2.0.22 (23.4 MB ARM):\n1. Central Semantic Theme Extension (AppPalette): Added lib/theme/app_palette.dart exposing surfaceBg, surfaceCard, surfaceElevated, surfaceHeader, borderSubtle, divider, textPrimary, textSecondary, textMuted, accentPrimary, accentSecondary, badgeTextOnAccent, scrim, shadow, and inputFill across classicTeal (unchanged signature default), light, and dark palettes.\n2. Live App-Wide Theme Switching: Wired AppPalette.activeThemeNotifier at the root MaterialApp in main.dart and complete component themes in app_settings.dart so switching themes immediately repaints dialogs, bottom sheets, text inputs, buttons, drawers, and pushed routes.\n3. APP THEME Selector & 16-File Hardcoded Teal Cleanup: Added an APP THEME ChoiceChip selector in SettingsDialog and replaced hardcoded dark-teal chrome colors across trans_lines_home_screen.dart, right_feeder_drawer.dart, settings_dialog.dart, fault_inspection_screen.dart, fault_result_screen.dart, fault_history_screen.dart, feeder_route_verification_dialog.dart, route_sequence_screen.dart, tripping_breakdown_entry_sheet.dart, tripping_breakdown_screen.dart, routine_patrol_screen.dart, crossings_screen.dart, crossings_abstract_sheet.dart, tower_phase_editor_screen.dart, map_layer_manager_sheet.dart, and base_map_quick_switcher.dart.\n4. Light/Dark Contrast & Safety: Preserved all semantic status colors (red=fault, green=OK, amber=LINE OUT, cyan=LINE IN), feeder polyline colors, line rendering, DB schemas, and REGRESSION_CHECKLIST.md untouched.\n5. Verified: 344/344 tests passing (including new app_palette_theme_test.dart), 0 analyzer errors, 0 warnings.",
-  "stableVersionIdentifier": "2.0.21",
+  "releaseNotes": "Trans-Lines GIS v2.0.23 (23.5 MB ARM):\n1. Central Design Tokens & Shared Badges: Added AppTheme, AppSpacing, AppRadius, AppBadge (230 kV, 110 kV, SC, DC, LINE IN, LINE OUT), and status/button tokens in AppPalette.\n2. Tabular Typography & Zero-Truncation Pass: Added AppTheme.tabularStyle for aligned distances/coordinates/counts/timestamps and fixed narrow-screen (360 px) wrapping across Fault Inspection, Fault Result, Route Verification, and Tripping Breakdown.\n3. Unified Frosted-Glass Map Rail: Grouped Layers, Base Map, My Location, and Zoom In/Out into a sleek theme-aware translucent vertical rail with 46x44 px touch targets.\n4. Overlapping-Feeder Sheet & Tactile Polish: Color-coded 5 px left bars, standardized pills, tabular cumulative distance, one-thumb quick action row (Navigate, Start Line, Edit Line, Delete), subtle haptics, and 180 ms AnimatedSwitcher transitions.\n5. Verified: 346/346 tests passing, 0 analyzer errors, 0 warnings.",
+  "stableVersionIdentifier": "2.0.22",
   "minSupportedVersion": 1,
   "previousStableRelease": {
-    "versionCode": 75,
-    "versionName": "2.0.21",
+    "versionCode": 76,
+    "versionName": "2.0.22",
     "releaseDate": "2026-12-31",
-    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.21/app-release.apk",
-    "apkChecksum": "be1eb10b8d51c1b9d2237a96dc864b125d5213d67d2ba7aef288bb220848452d",
-    "apkSize": "23.5 MB",
+    "apkUrl": "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.22/app-release.apk",
+    "apkChecksum": "e736caa37b5687f62f4072cad4764a5509be8f452232e8ea4409b951a8463fcd",
+    "apkSize": "23.4 MB",
     "releaseStatus": "Stable",
-    "releaseNotes": "Trans-Lines GIS v2.0.21 (23.5 MB ARM):\n1. Verbatim v2.0.7+61 Line Engine Port: Replaced temporary SpanPlacement / joinSharedOffsetEndpoints workaround with the real v2.0.7+61 line engine (GeodesicMath.anchorPointsByPlacements, canonicalSpan, offsetCanonicalSegment, offsetSegment, offsetPolyline, offsetPointPerpendicular, and shared-corridor edge offsets across distinct visible feeders).\n2. Per-Point & Per-Span SQLite Persistence: Added backward-compatible migrations for is_explicit_single_line, line_placement, segment_placements_json, and point_placements_json across all DB insert/update/load paths.\n3. Hybrid Draw Line & Inline Edit Line Sheet: Restored the 5-chip Draw Line selector (C | L\u2192L | R\u2192R | L\u2192R | R\u2192L | \u21c4 Flip), clickable per-tower L/C/R link dots with instant in-place refresh, accidental double-back guard, glowing selected-line highlight card, and inline Edit Line sheet (rename, SC/DC toggle, All L/C/R, per-span Left/Center/Right live preview, Edit Points mode, Save Changes, Delete) via map tap and RightFeederDrawer onSelectLine.\n4. v2.0.7 Fine Line Width & Parallel Spacing Controls: Restored 230kV/110kV sliders (0.25..10.0 px, 39 divisions, _formatLineWidth), Parallel Track Separation slider (1.5..8.0 px, default 4.0 px), and fixed SettingsDialog header overflow on narrow screens.\n5. Safeguards & Post-v2.0.7 Features Preserved: Zoom-reactive fresh PolylineLayer rebuild (onMapReady + >= 0.1 delta + ValueKey), SC lines never forced into DC by folder.isDoubleCircuit, Compass/pill hidden during Draw Line mode, Tension Tower, RouteSequenceScreen, LINE IN/OUT & Return Loop fault fixes, Fault Site Photos & Notes, tripping_breakdown.db, Base Map quick switcher, and per-feeder colors on map & overlapping-feeders sheet.\n6. Verified: 340/340 tests passing, 0 analyzer errors, 0 warnings."
+    "releaseNotes": "Trans-Lines GIS v2.0.22 (23.4 MB ARM): Central AppPalette theme extension and app-wide live theming."
   }
 }
