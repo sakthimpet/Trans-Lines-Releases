@@ -1,24 +1,24 @@
 ﻿{
     "applicationId":  "com.example.tantransco_lines",
     "appName":  "Trans-Lines GIS",
-    "versionCode":  62,
-    "versionName":  "2.0.8",
+    "versionCode":  78,
+    "versionName":  "2.0.24",
     "releaseDate":  "2027-01-01",
-    "apkUrl":  "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.8/app-release.apk",
-    "apkChecksum":  "8eb5f987185b9595e7e85bfa161b4bfeab428af5474d2685f2b41823be706c69",
+    "apkUrl":  "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.24/app-release.apk",
+    "apkChecksum":  "0f98679f8dffe6f2d32aef93c79877125f293aacc603795443d494e3f0efb311",
     "apkSize":  "33.9 MB",
     "releaseStatus":  "Stable",
-    "releaseNotes":  "Trans-Lines GIS v2.0.8:\n1. Instant 0-lag GIS layer toggles (Feeder Lines, Tower Markers, Fault Locations).\n2. Active feeder tower markers always render in front on DC / overlapping towers.\n3. Fixed Draw Line span chip sync on per-tower dot tap and Undo.\n4. UI upgrades: AppPalette themes, tabular numbers, Frosted-Glass Rail \u0026 context sheet.",
-    "stableVersionIdentifier":  "2.0.8",
+    "releaseNotes":  "Trans-Lines GIS v2.0.24:\n1. Instant 0-lag GIS layer toggles (Feeder Lines, Tower Markers, Fault Locations).\n2. Active feeder tower markers always render in front on DC / overlapping towers.\n3. Fixed Draw Line span chip sync on per-tower dot tap and Undo.\n4. UI upgrades: AppPalette themes, tabular numbers, Frosted-Glass Rail \u0026 context sheet.",
+    "stableVersionIdentifier":  "2.0.24",
     "minSupportedVersion":  1,
     "previousStableRelease":  {
-                                  "versionCode":  77,
-                                  "versionName":  "2.0.23",
+                                  "versionCode":  62,
+                                  "versionName":  "2.0.8",
                                   "releaseDate":  "2027-01-01",
-                                  "apkUrl":  "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.23/app-release.apk",
-                                  "apkChecksum":  "d8428f45fb8a702bcdb12e0c5f5a8251861435c505cf73c3258ebc8c9081ab4b",
-                                  "apkSize":  "23.5 MB",
+                                  "apkUrl":  "https://github.com/sakthimpet/Trans-Lines-Releases/releases/download/v2.0.8/app-release.apk",
+                                  "apkChecksum":  "8eb5f987185b9595e7e85bfa161b4bfeab428af5474d2685f2b41823be706c69",
+                                  "apkSize":  "33.9 MB",
                                   "releaseStatus":  "Stable",
-                                  "releaseNotes":  "Trans-Lines GIS v2.0.23 (23.5 MB ARM):\n1. Central Design Tokens \u0026 Shared Badges: Added AppTheme, AppSpacing, AppRadius, AppBadge (230 kV, 110 kV, SC, DC, LINE IN, LINE OUT), and status/button tokens in AppPalette.\n2. Tabular Typography \u0026 Zero-Truncation Pass: Added AppTheme.tabularStyle for aligned distances/coordinates/counts/timestamps and fixed narrow-screen (360 px) wrapping across Fault Inspection, Fault Result, Route Verification, and Tripping Breakdown.\n3. Unified Frosted-Glass Map Rail: Grouped Layers, Base Map, My Location, and Zoom In/Out into a sleek theme-aware translucent vertical rail with 46x44 px touch targets.\n4. Overlapping-Feeder Sheet \u0026 Tactile Polish: Color-coded 5 px left bars, standardized pills, tabular cumulative distance, one-thumb quick action row (Navigate, Start Line, Edit Line, Delete), subtle haptics, and 180 ms AnimatedSwitcher transitions.\n5. Verified: 346/346 tests passing, 0 analyzer errors, 0 warnings."
+                                  "releaseNotes":  "Trans-Lines GIS v2.0.8:\n1. Instant 0-lag GIS layer toggles (Feeder Lines, Tower Markers, Fault Locations).\n2. Active feeder tower markers always render in front on DC / overlapping towers.\n3. Fixed Draw Line span chip sync on per-tower dot tap and Undo.\n4. UI upgrades: AppPalette themes, tabular numbers, Frosted-Glass Rail \u0026 context sheet."
                               }
 }
